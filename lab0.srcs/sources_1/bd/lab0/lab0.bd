@@ -1,0 +1,147 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x461D7BB1461D7BB1",
+      "device": "xc7a35tcsg324-1",
+      "name": "lab0",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2019.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "xup_and2_0": "",
+      "xup_or2_0": "",
+      "xup_inv_0": "",
+      "xup_xor2_0": "",
+      "xup_nor2_0": "",
+      "xup_nand2_0": "",
+      "xup_xnor2_0": ""
+    },
+    "ports": {
+      "sw0": {
+        "direction": "I"
+      },
+      "ld2_0": {
+        "direction": "O"
+      },
+      "sw1": {
+        "direction": "I"
+      },
+      "ld2_1": {
+        "direction": "O"
+      },
+      "ld2_2": {
+        "direction": "O"
+      },
+      "ld2_3": {
+        "direction": "O"
+      },
+      "ld2_4": {
+        "direction": "O"
+      },
+      "ld2_5": {
+        "direction": "O"
+      },
+      "ld2_6": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "xup_and2_0": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "lab0_xup_and2_0_0"
+      },
+      "xup_or2_0": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "lab0_xup_or2_0_0"
+      },
+      "xup_inv_0": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "lab0_xup_inv_0_0"
+      },
+      "xup_xor2_0": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "lab0_xup_xor2_0_0"
+      },
+      "xup_nor2_0": {
+        "vlnv": "xilinx.com:xup:xup_nor2:1.0",
+        "xci_name": "lab0_xup_nor2_0_0"
+      },
+      "xup_nand2_0": {
+        "vlnv": "xilinx.com:xup:xup_nand2:1.0",
+        "xci_name": "lab0_xup_nand2_0_0"
+      },
+      "xup_xnor2_0": {
+        "vlnv": "xilinx.com:xup:xup_xnor2:1.0",
+        "xci_name": "lab0_xup_xnor2_0_0"
+      }
+    },
+    "nets": {
+      "a_0_1": {
+        "ports": [
+          "sw0",
+          "xup_and2_0/a",
+          "xup_or2_0/a",
+          "xup_inv_0/a",
+          "xup_xor2_0/a",
+          "xup_nor2_0/a",
+          "xup_nand2_0/a",
+          "xup_xnor2_0/a"
+        ]
+      },
+      "xup_and2_0_y": {
+        "ports": [
+          "xup_and2_0/y",
+          "ld2_0"
+        ]
+      },
+      "b_0_1": {
+        "ports": [
+          "sw1",
+          "xup_and2_0/b",
+          "xup_or2_0/b",
+          "xup_xor2_0/b",
+          "xup_nor2_0/b",
+          "xup_nand2_0/b",
+          "xup_xnor2_0/b"
+        ]
+      },
+      "xup_or2_0_y": {
+        "ports": [
+          "xup_or2_0/y",
+          "ld2_1"
+        ]
+      },
+      "xup_inv_0_y": {
+        "ports": [
+          "xup_inv_0/y",
+          "ld2_2"
+        ]
+      },
+      "xup_xor2_0_y": {
+        "ports": [
+          "xup_xor2_0/y",
+          "ld2_3"
+        ]
+      },
+      "xup_nor2_0_y": {
+        "ports": [
+          "xup_nor2_0/y",
+          "ld2_4"
+        ]
+      },
+      "xup_nand2_0_y": {
+        "ports": [
+          "xup_nand2_0/y",
+          "ld2_5"
+        ]
+      },
+      "xup_xnor2_0_y": {
+        "ports": [
+          "xup_xnor2_0/y",
+          "ld2_6"
+        ]
+      }
+    }
+  }
+}
